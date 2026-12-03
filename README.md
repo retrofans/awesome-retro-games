@@ -32,13 +32,13 @@ Retro gaming covers everything from 8-bit consoles to early 3D systems. This lis
 A new classic game is featured here every day. [Browse the full archive](https://github.com/retrofans/awesome-retro-games/tree/main/daily).
 
 <!-- daily:start -->
+- 2026-12-03 - [Super Robot Wars EX (SNES, 1994)](https://emuall.com/games/super-robot-wars-ex-iEEhmtbJdZTH2B4Zf7jcV5)
 - 2026-12-02 - [Nostalgeo no Kaze (DS, 2008)](https://emuall.com/games/nostalgeo-no-kaze-CTRa6gPBrKoj8re7Abqa9t)
 - 2026-12-01 - [Donkey Kong Country 2 - Diddy's Kong Quest (SNES, 1995)](https://emuall.com/games/donkey-kong-country-2-diddy-s-kong-quest-VuNTGx2oow3QFbrHwXKK9p)
 - 2026-11-30 - [Game Boy Gallery 4 (GBC, 2002)](https://emuall.com/games/game-boy-gallery-4-wzVjtd6zGn6z5NXUgkLhMC)
 - 2026-11-29 - [Zombie Hunter (NES, 1987)](https://emuall.com/games/zombie-hunter-JCmL2zmy55XtWjqsQKqv5G)
 - 2026-11-28 - [America Daitouryou Senkyo (NES, 1988)](https://emuall.com/games/america-daitouryou-senkyo-RNHoj9uPNPvh9whHPY87ZV)
 - 2026-11-27 - [Ouran High School Host Club DS 1.0 (DS, 2007)](https://emuall.com/games/ouran-high-school-host-club-ds-1-0-bGqYHpgvpcKwzmUUuZgtSk)
-- 2026-11-26 - [Attack of the Killer Tomatoes (GB, 1992)](https://emuall.com/games/attack-of-the-killer-tomatoes-HjHcNrFa7NEwoeHDbYqVnB)
 <!-- daily:end -->
 
 ## Browse by Platform
