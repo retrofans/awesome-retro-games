@@ -32,13 +32,13 @@ Retro gaming covers everything from 8-bit consoles to early 3D systems. This lis
 A new classic game is featured here every day. [Browse the full archive](https://github.com/retrofans/awesome-retro-games/tree/main/daily).
 
 <!-- daily:start -->
+- 2026-12-11 - [Atelier Shallie Plus: Alchemists of the Dusk Sea (PSV, 2017)](https://emuall.com/games/atelier-shallie-plus-alchemists-of-the-dusk-sea-ETb79vi89euNTvDZrERdVT)
 - 2026-12-10 - [Konjiki no Gashbell!! Unare! Yuujou no Zakeru 2 (GBA, 2004)](https://emuall.com/games/konjiki-no-gashbell-unare-yuujou-no-zakeru-2-TRbP6wyuC25LWbigviLWrP)
 - 2026-12-09 - [2 Games in 1 - SpongeBob SquarePants - SuperSponge + Revenge of the Flying Dutchman (GBA, 2002)](https://emuall.com/games/2-games-in-1-spongebob-squarepants-supersponge-revenge-of-VxDXJbExRmZ5NRF9DqGQpU)
 - 2026-12-08 - [Starflight (MD, 1991)](https://emuall.com/games/starflight-iKZwJH35Gkcw9JSewuxQXu)
 - 2026-12-07 - [Brothers Conflict - Passion Pink (PSP, 2012)](https://emuall.com/games/brothers-conflict-passion-pink-GbGQpRw9SM3adnqqYKTsuD)
 - 2026-12-06 - [Shining Force I - The Gods' Heritage (MD, 1992)](https://emuall.com/games/shining-force-i-the-gods-heritage-ro9zhcbdVGbGFZGTgkNEH7)
 - 2026-12-05 - [Gardening Guide - How to Get Green Fingers (DS, 2008)](https://emuall.com/games/gardening-guide-how-to-get-green-fingers-kCiEHSKV29fMscZ9nwKoqJ)
-- 2026-12-04 - [Dungeon Explorer - Jashin no Ryouiki (DS, 2006)](https://emuall.com/games/dungeon-explorer-jashin-no-ryouiki-SSGoWfFLhAnAX2LHmD7h48)
 <!-- daily:end -->
 
 ## Browse by Platform
