@@ -32,13 +32,13 @@ Retro gaming covers everything from 8-bit consoles to early 3D systems. This lis
 A new classic game is featured here every day. [Browse the full archive](https://github.com/retrofans/awesome-retro-games/tree/main/daily).
 
 <!-- daily:start -->
+- 2026-12-16 - [Lost Treasures of Alexandria, The (DS, 2011)](https://emuall.com/games/lost-treasures-of-alexandria-the-ZZEh89T36iLUWmhgSgQsX8)
 - 2026-12-15 - [Mortal Kombat II (GB, 1993)](https://emuall.com/games/mortal-kombat-ii-EJESTYgYZp4sQBJRNHUXhK)
 - 2026-12-14 - [The Urbz - Sims in the City (DS, 2004)](https://emuall.com/games/the-urbz-sims-in-the-city-pbrxvpxG3fC2Fyw9rcWNCn)
 - 2026-12-13 - [DS Motte Tabi ni Deyo - Kyoto (DS, 2008)](https://emuall.com/games/ds-motte-tabi-ni-deyo-kyoto-HPymgbDxPPP23biEgf9oPX)
 - 2026-12-12 - [Kick (upright) (ARCADE, 1981)](https://emuall.com/games/kick-upright-hEQn2qCmik7XLopuf7ZEgL)
 - 2026-12-11 - [Atelier Shallie Plus: Alchemists of the Dusk Sea (PSV, 2017)](https://emuall.com/games/atelier-shallie-plus-alchemists-of-the-dusk-sea-ETb79vi89euNTvDZrERdVT)
 - 2026-12-10 - [Konjiki no Gashbell!! Unare! Yuujou no Zakeru 2 (GBA, 2004)](https://emuall.com/games/konjiki-no-gashbell-unare-yuujou-no-zakeru-2-TRbP6wyuC25LWbigviLWrP)
-- 2026-12-09 - [2 Games in 1 - SpongeBob SquarePants - SuperSponge + Revenge of the Flying Dutchman (GBA, 2002)](https://emuall.com/games/2-games-in-1-spongebob-squarepants-supersponge-revenge-of-VxDXJbExRmZ5NRF9DqGQpU)
 <!-- daily:end -->
 
 ## Browse by Platform
