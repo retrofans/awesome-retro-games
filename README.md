@@ -32,13 +32,13 @@ Retro gaming covers everything from 8-bit consoles to early 3D systems. This lis
 A new classic game is featured here every day. [Browse the full archive](https://github.com/retrofans/awesome-retro-games/tree/main/daily).
 
 <!-- daily:start -->
+- 2026-12-19 - [Battlefield: Bad Company 2 (XBOX360, 2010)](https://emuall.com/games/battlefield-bad-company-2-omqTcMkSsPBkTy27xAswuf)
 - 2026-12-18 - [Qui Qui (GBC, 2000)](https://emuall.com/games/qui-qui-NkVPddpFvyHjUnhUYu5eHJ)
 - 2026-12-17 - [Jewel Quest - Solitaire - Solitaire with a Twist! (DS, 2009)](https://emuall.com/games/jewel-quest-solitaire-solitaire-with-a-twist-jdiGR8NQZZDVgvmA9itvYD)
 - 2026-12-16 - [Lost Treasures of Alexandria, The (DS, 2011)](https://emuall.com/games/lost-treasures-of-alexandria-the-ZZEh89T36iLUWmhgSgQsX8)
 - 2026-12-15 - [Mortal Kombat II (GB, 1993)](https://emuall.com/games/mortal-kombat-ii-EJESTYgYZp4sQBJRNHUXhK)
 - 2026-12-14 - [The Urbz - Sims in the City (DS, 2004)](https://emuall.com/games/the-urbz-sims-in-the-city-pbrxvpxG3fC2Fyw9rcWNCn)
 - 2026-12-13 - [DS Motte Tabi ni Deyo - Kyoto (DS, 2008)](https://emuall.com/games/ds-motte-tabi-ni-deyo-kyoto-HPymgbDxPPP23biEgf9oPX)
-- 2026-12-12 - [Kick (upright) (ARCADE, 1981)](https://emuall.com/games/kick-upright-hEQn2qCmik7XLopuf7ZEgL)
 <!-- daily:end -->
 
 ## Browse by Platform
