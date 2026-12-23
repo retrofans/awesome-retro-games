@@ -32,13 +32,13 @@ Retro gaming covers everything from 8-bit consoles to early 3D systems. This lis
 A new classic game is featured here every day. [Browse the full archive](https://github.com/retrofans/awesome-retro-games/tree/main/daily).
 
 <!-- daily:start -->
+- 2026-12-23 - [Grand Seas Adventure: Gaiden (PS1, 1997)](https://emuall.com/games/grand-seas-adventure-gaiden-bf3z3XKiopjRUBq5acpMBW)
 - 2026-12-22 - [Tony Hawk's Skateboarding Downhill (GBA, 2002)](https://emuall.com/games/tony-hawk-s-skateboarding-downhill-G3w9GfP9mYTFtCF8iRLx2G)
 - 2026-12-21 - [Dekita yo! Mama. - Mitsugo no Kuma-san - Onnanoko (DS, 2007)](https://emuall.com/games/dekita-yo-mama-mitsugo-no-kuma-san-onnanoko-2ZhgKfoTKLuuSc8AxyVZvA)
 - 2026-12-20 - [Captain America and the Avengers (SNES, 1993)](https://emuall.com/games/captain-america-and-the-avengers-KeBvAZwnSdnyfArMFsqCDx)
 - 2026-12-19 - [Battlefield: Bad Company 2 (XBOX360, 2010)](https://emuall.com/games/battlefield-bad-company-2-omqTcMkSsPBkTy27xAswuf)
 - 2026-12-18 - [Qui Qui (GBC, 2000)](https://emuall.com/games/qui-qui-NkVPddpFvyHjUnhUYu5eHJ)
 - 2026-12-17 - [Jewel Quest - Solitaire - Solitaire with a Twist! (DS, 2009)](https://emuall.com/games/jewel-quest-solitaire-solitaire-with-a-twist-jdiGR8NQZZDVgvmA9itvYD)
-- 2026-12-16 - [Lost Treasures of Alexandria, The (DS, 2011)](https://emuall.com/games/lost-treasures-of-alexandria-the-ZZEh89T36iLUWmhgSgQsX8)
 <!-- daily:end -->
 
 ## Browse by Platform
