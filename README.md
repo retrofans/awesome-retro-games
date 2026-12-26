@@ -32,13 +32,13 @@ Retro gaming covers everything from 8-bit consoles to early 3D systems. This lis
 A new classic game is featured here every day. [Browse the full archive](https://github.com/retrofans/awesome-retro-games/tree/main/daily).
 
 <!-- daily:start -->
+- 2026-12-26 - [Cal Ripken Jr. Baseball (MD, 1992)](https://emuall.com/games/cal-ripken-jr-baseball-iCMLNNz5zJ6WTAFtQ9afcq)
 - 2026-12-25 - [Derby Jockey - Kishu Ou e no Michi (SNES, 1994)](https://emuall.com/games/derby-jockey-kishu-ou-e-no-michi-6znB2ppXTsgiQMtM76ZGhQ)
 - 2026-12-24 - [Borderline (Japan, Europe) (SG1000, 1983)](https://emuall.com/games/borderline-japan-europe-VDxqTZUpSxGz2fQWFNJqRm)
 - 2026-12-23 - [Grand Seas Adventure: Gaiden (PS1, 1997)](https://emuall.com/games/grand-seas-adventure-gaiden-bf3z3XKiopjRUBq5acpMBW)
 - 2026-12-22 - [Tony Hawk's Skateboarding Downhill (GBA, 2002)](https://emuall.com/games/tony-hawk-s-skateboarding-downhill-G3w9GfP9mYTFtCF8iRLx2G)
 - 2026-12-21 - [Dekita yo! Mama. - Mitsugo no Kuma-san - Onnanoko (DS, 2007)](https://emuall.com/games/dekita-yo-mama-mitsugo-no-kuma-san-onnanoko-2ZhgKfoTKLuuSc8AxyVZvA)
 - 2026-12-20 - [Captain America and the Avengers (SNES, 1993)](https://emuall.com/games/captain-america-and-the-avengers-KeBvAZwnSdnyfArMFsqCDx)
-- 2026-12-19 - [Battlefield: Bad Company 2 (XBOX360, 2010)](https://emuall.com/games/battlefield-bad-company-2-omqTcMkSsPBkTy27xAswuf)
 <!-- daily:end -->
 
 ## Browse by Platform
