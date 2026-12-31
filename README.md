@@ -144,6 +144,7 @@ Arcade
 - [The Strong National Museum of Play](https://www.museumofplay.org) - Museum with one of the largest video game collections.
 - [MobyGames](https://www.mobygames.com) - Credits, release dates and screenshots for games across platforms.
 - [RetroAchievements](https://retroachievements.org) - Achievements for classic games running in supported emulators.
+- [PixelPulse News N64 Release List](https://pixelpulsenews.42web.io/n64-games-list/) - All 286 North American Nintendo 64 releases, rebuilt from Nintendo of America's archived release data, with a source and check date on every row.
 
 ## Game History and Guides
 
