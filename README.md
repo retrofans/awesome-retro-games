@@ -32,13 +32,13 @@ Retro gaming covers everything from 8-bit consoles to early 3D systems. This lis
 A new classic game is featured here every day. [Browse the full archive](https://github.com/retrofans/awesome-retro-games/tree/main/daily).
 
 <!-- daily:start -->
+- 2026-12-31 - [Just Sing! - Vol. 2 (DS, 2011)](https://emuall.com/games/just-sing-vol-2-SRnzZZdK5JqSKBiCjSx3z4)
 - 2026-12-30 - [Crayon Shin-chan - Shokugan-to Daibouken (GBA, 2004)](https://emuall.com/games/crayon-shin-chan-shokugan-to-daibouken-EzQTu72o9YeDYMR4MtxFFo)
 - 2026-12-29 - [Batman - Return of the Joker (NES, 1991)](https://emuall.com/games/batman-return-of-the-joker-3kbTAxQ42z5z8GnMCxvE8B)
 - 2026-12-28 - [Mickey Mouse II (GB, 1991)](https://emuall.com/games/mickey-mouse-ii-vJSjt9mL4dwMy6hAUqGsgQ)
 - 2026-12-27 - [Kirby Battle Royale (3DS, 2017)](https://emuall.com/games/kirby-battle-royale-doofTED9LwN46z8NGhdTVn)
 - 2026-12-26 - [Cal Ripken Jr. Baseball (MD, 1992)](https://emuall.com/games/cal-ripken-jr-baseball-iCMLNNz5zJ6WTAFtQ9afcq)
 - 2026-12-25 - [Derby Jockey - Kishu Ou e no Michi (SNES, 1994)](https://emuall.com/games/derby-jockey-kishu-ou-e-no-michi-6znB2ppXTsgiQMtM76ZGhQ)
-- 2026-12-24 - [Borderline (Japan, Europe) (SG1000, 1983)](https://emuall.com/games/borderline-japan-europe-VDxqTZUpSxGz2fQWFNJqRm)
 <!-- daily:end -->
 
 ## Browse by Platform
