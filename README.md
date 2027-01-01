@@ -26,7 +26,7 @@ Retro gaming covers everything from 8-bit consoles to early 3D systems. This lis
 - [js-dos](https://js-dos.com) - Run DOS games and programs in the browser.
 - [Internet Arcade](https://archive.org/details/internetarcade) - Browser-playable classic arcade machines from the Internet Archive.
 - [Console Living Room](https://archive.org/details/consolelivingroom) - Console games playable in the browser from the Internet Archive.
-- [Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html) - Unofficial fan HD remaster ports of old Java phone games, playable in the browser.
+- [Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html) - Unofficial fan HD remaster ports of old Java phone games, for download or online play.
 
 ## Game of the Day
 
